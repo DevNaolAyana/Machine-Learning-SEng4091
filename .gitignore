@@ -5,3 +5,7 @@
 # Large Lab 2 skin cancer dataset (kept locally only)
 05_Neural_Networks/skin_cancer_classification_dataset.zip
 05_Neural_Networks/skin_cancer_classification_dataset/
+
+# Large Kaggle MNIST dataset (70,000 images kept locally only)
+05_Neural_Networks/mnist_dataset.zip
+05_Neural_Networks/mnist_dataset/
